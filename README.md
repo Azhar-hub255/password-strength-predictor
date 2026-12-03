@@ -2,8 +2,6 @@
 
 A Flask web app that rates a password as **Weak**, **Medium** or **Strong** using a scikit-learn model trained on about 670,000 labelled passwords.
 
-![Desktop](docs/screenshots/desktop_medium.png)
-
 ## Features
 
 - **Key visual.** Every character typed cuts one notch into a brass key. Digits and symbols cut deeper than letters, so the shape of the key shows the make-up of the password at a glance.
@@ -12,10 +10,6 @@ A Flask web app that rates a password as **Weak**, **Medium** or **Strong** usin
 - **Result beside the form** on wide screens, below it on phones (the page scrolls to it).
 - Error messages appear on the page, Enter key submits, and results fade when the password is edited so an old verdict is never mistaken for a new one.
 - Keyboard focus is always visible, reduced-motion settings are respected and fonts are self-hosted so the app works offline.
-
-| Desktop, before checking | Phone |
-|---|---|
-| ![Desktop, empty](docs/screenshots/desktop_empty.png) | ![Phone](docs/screenshots/mobile_strong.png) |
 
 ## Project structure
 
@@ -38,8 +32,7 @@ password-strength-predictor/
 │   ├── script.js
 │   └── fonts/                   Archivo + IBM Plex Mono (SIL OFL)
 ├── tests/                       pytest suite
-├── training_logs/               console output of every pipeline step
-└── docs/screenshots/
+└── training_logs/               console output of every pipeline step
 ```
 
 ## Running the app
