@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Dataset files (do not upload)
+ML data.csv
+cleaned_password_data.csv
+data_source/
+
+# Environment variables
+.env
+
+# Editor settings
+.vscode/
+.idea/
+.DS_Store
