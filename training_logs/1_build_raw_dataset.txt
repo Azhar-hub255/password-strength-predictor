@@ -1,0 +1,5 @@
+Source header: ['password', 'strength']
+Rows written: 669640
+Malformed rows dropped: 239
+Rows with an invalid label dropped: 0
+Saved as ML data.csv

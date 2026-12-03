@@ -1,0 +1,74 @@
+Loading cleaned dataset...
+
+==================================================
+Training: Decision Tree
+Accuracy: 100.0 %
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     17940
+           1       1.00      1.00      1.00     99360
+           2       1.00      1.00      1.00     16628
+
+    accuracy                           1.00    133928
+   macro avg       1.00      1.00      1.00    133928
+weighted avg       1.00      1.00      1.00    133928
+
+Confusion Matrix:
+[[17940     0     0]
+ [    0 99360     0]
+ [    0     0 16628]]
+
+==================================================
+Training: Random Forest
+Accuracy: 100.0 %
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     17940
+           1       1.00      1.00      1.00     99360
+           2       1.00      1.00      1.00     16628
+
+    accuracy                           1.00    133928
+   macro avg       1.00      1.00      1.00    133928
+weighted avg       1.00      1.00      1.00    133928
+
+Confusion Matrix:
+[[17940     0     0]
+ [    0 99360     0]
+ [    0     0 16628]]
+
+==================================================
+Training: Logistic Regression
+Accuracy: 100.0 %
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     17940
+           1       1.00      1.00      1.00     99360
+           2       1.00      1.00      1.00     16628
+
+    accuracy                           1.00    133928
+   macro avg       1.00      1.00      1.00    133928
+weighted avg       1.00      1.00      1.00    133928
+
+Confusion Matrix:
+[[17940     0     0]
+ [    0 99360     0]
+ [    0     0 16628]]
+
+==================================================
+MODEL COMPARISON
+Decision Tree : 100.0 %
+Random Forest : 100.0 %
+Logistic Regression : 100.0 %
+
+Best Model: Decision Tree
+Model saved successfully!
+
+real	0m8.982s
+user	0m14.756s
+sys	0m0.249s

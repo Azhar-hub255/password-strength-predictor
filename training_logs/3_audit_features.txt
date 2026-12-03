@@ -1,0 +1,44 @@
+Loading dataset...
+Dataset loaded: (669640, 6)
+
+Extracting features...
+
+FEATURE SUMMARY:
+              length      uppercase  ...        special        numeric
+count  669639.000000  669639.000000  ...  669639.000000  669639.000000
+mean        9.991648       0.793974  ...       0.046713       3.181904
+std         2.819954       2.285069  ...       0.344021       2.001446
+min         1.000000       0.000000  ...       0.000000       0.000000
+25%         8.000000       0.000000  ...       0.000000       2.000000
+50%         9.000000       0.000000  ...       0.000000       3.000000
+75%        11.000000       0.000000  ...       0.000000       4.000000
+max       220.000000      80.000000  ...      29.000000      39.000000
+
+[8 rows x 5 columns]
+
+EXISTING FEATURE VERIFICATION:
+
+ UPPERCASE
+Existing values: 669639
+Mismatches: 134
+
+ LOWERCASE
+Existing values: 669639
+Mismatches: 81
+
+ SPECIAL
+Existing values: 669639
+Mismatches: 221
+
+ NUMERIC
+Existing values: 669639
+Mismatches: 23
+
+DUPLICATE PASSWORD ANALYSIS:
+Duplicate passwords: 0
+Conflicting strength labels: 0
+
+PASSWORD LENGTH CHECK:
+Passwords longer than 32 characters: 27
+
+FEATURE AUDIT COMPLETED!

@@ -1,0 +1,81 @@
+
+FIRST 10 RECORDS:   (passwords masked before saving this log)
+           password  strength  uppercase  lowercase  special  numeric
+0          ********         1          0          4        0        4
+1          ********         1          0          4        0        4
+2         *********         1          0          7        0        2
+3          ********         1          0          5        0        3
+4       ***********         1          0         10        0        1
+5  ****************         2          9          5        0        2
+6          ********         1          0          6        0        2
+7          ********         1          0          1        0        7
+8      ************         1          0          8        0        4
+9          ********         1          0          2        0        6
+
+DATASET SHAPE:
+(669640, 6)
+
+MISSING VALUES:
+password     1
+strength     0
+uppercase    0
+lowercase    0
+special      0
+numeric      0
+dtype: int64
+
+DUPLICATE RECORDS:
+0
+
+STRENGTH DISTRIBUTION:
+strength
+0     89702
+1    496801
+2     83137
+Name: count, dtype: int64
+
+DATA TYPES:
+password       str
+strength     int64
+uppercase    int64
+lowercase    int64
+special      int64
+numeric      int64
+dtype: object
+
+MISSING VALUE PATTERNS:
+password  strength  uppercase  lowercase  special  numeric
+False     False     False      False      False    False      669639
+True      False     False      False      False    False           1
+Name: count, dtype: int64
+
+NON-MISSING VALUES PER COLUMN:
+password     669639
+strength     669640
+uppercase    669640
+lowercase    669640
+special      669640
+numeric      669640
+dtype: int64
+
+EXAMPLES OF ROWS WITH MISSING FEATURES:
+        strength  uppercase  lowercase  special  numeric
+367579         0          0          3        0        0
+
+PASSWORD LENGTH STATISTICS:
+count    669639.000000
+mean          9.991648
+std           2.819954
+min           1.000000
+25%           8.000000
+50%           9.000000
+75%          11.000000
+max         220.000000
+Name: password, dtype: float64
+
+STRENGTH LABELS:
+[1 2 0]
+
+real	0m1.087s
+user	0m0.953s
+sys	0m0.119s

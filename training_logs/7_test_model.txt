@@ -1,0 +1,12 @@
+
+PASSWORD STRENGTH PREDICTIONS
+
+Password: ******
+Predicted strength: Weak
+-----------------------------------
+Password: *********
+Predicted strength: Medium
+-----------------------------------
+Password: ************
+Predicted strength: Medium
+-----------------------------------

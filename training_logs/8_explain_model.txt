@@ -1,0 +1,22 @@
+Saved model: DecisionTreeClassifier
+
+Distinct feature combinations: 3614
+Combinations with more than one label: 0
+
+Decision rules (depth 2 , leaves 3 ):
+|--- length <= 7.50
+|   |--- class: 0
+|--- length >  7.50
+|   |--- length <= 13.50
+|   |   |--- class: 1
+|   |--- length >  13.50
+|   |   |--- class: 2
+
+Feature importances:
+length       1.0
+uppercase    0.0
+lowercase    0.0
+special      0.0
+numeric      0.0
+
+Label equals length bucket (1-7 weak, 8-13 medium, 14+ strong): 669639 of 669639 (100.0000%)

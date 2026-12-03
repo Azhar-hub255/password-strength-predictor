@@ -1,0 +1,29 @@
+Loading original dataset...
+Original records: 669640
+
+Extracting fresh features...
+
+CLEANING COMPLETED!
+Final dataset shape: (669639, 6)
+
+Strength distribution:
+strength
+0     89701
+1    496801
+2     83137
+Name: count, dtype: int64
+
+Missing values:
+length       0
+uppercase    0
+lowercase    0
+special      0
+numeric      0
+strength     0
+dtype: int64
+
+Saved as cleaned_password_data.csv
+
+real	0m2.424s
+user	0m2.261s
+sys	0m0.112s
