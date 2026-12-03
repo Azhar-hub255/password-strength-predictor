@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Predictor</title>
+    <meta name="description" content="Check how strong a password is with a machine learning model.">
+
+    <link rel="preload" href="{{ url_for('static', filename='fonts/archivo-variable.woff2') }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <main class="page">
+
+        <header class="intro">
+            <h1>How strong is your password?</h1>
+            <p class="lede">
+                A machine learning model trained on about 670,000 labelled
+                passwords rates yours as weak, medium or strong.
+            </p>
+        </header>
+
+        <form id="checkForm" class="checker" novalidate>
+
+            <label for="password" class="field-label">Your password</label>
+
+            <div class="field">
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Type a password"
+                    autocomplete="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                    aria-describedby="keyCaption formError"
+                >
+                <button type="button" id="togglePassword" class="toggle" aria-controls="password" aria-pressed="false">
+                    Show
+                </button>
+            </div>
+
+            <figure class="key-figure">
+                <div class="key" aria-hidden="true">
+                    <span class="key-bow"></span>
+                    <span class="key-shank"></span>
+                    <span class="key-teeth" id="teeth"></span>
+                    <span class="key-tip"></span>
+                    <span class="key-more" id="teethMore" hidden></span>
+                </div>
+                <figcaption id="keyCaption">
+                    Each character you type cuts one notch. Digits and symbols cut deeper than letters.
+                </figcaption>
+            </figure>
+
+            <dl class="readout" aria-label="What the model sees">
+                <div class="readout-item readout-length">
+                    <dt>Length</dt>
+                    <dd id="featLength">0</dd>
+                </div>
+                <div class="readout-item">
+                    <dt><span class="cut cut-upper" aria-hidden="true"></span>Uppercase</dt>
+                    <dd id="featUpper">0</dd>
+                </div>
+                <div class="readout-item">
+                    <dt><span class="cut cut-lower" aria-hidden="true"></span>Lowercase</dt>
+                    <dd id="featLower">0</dd>
+                </div>
+                <div class="readout-item">
+                    <dt><span class="cut cut-digit" aria-hidden="true"></span>Digits</dt>
+                    <dd id="featDigits">0</dd>
+                </div>
+                <div class="readout-item">
+                    <dt><span class="cut cut-symbol" aria-hidden="true"></span>Symbols</dt>
+                    <dd id="featSymbols">0</dd>
+                </div>
+            </dl>
+            <p class="readout-note">
+                These five counts are all the model receives. It never sees the characters themselves.
+            </p>
+
+            <div class="actions">
+                <button type="submit" id="checkButton" class="check-button">Check strength</button>
+                <p id="formError" class="form-error" role="alert" hidden></p>
+            </div>
+
+        </form>
+
+        <section id="result" class="result is-empty" aria-live="polite" aria-labelledby="resultHeading">
+            <h2 id="resultHeading" class="result-heading">The model rates this password</h2>
+            <p id="strengthText" class="verdict" hidden></p>
+            <p id="resultEmpty" class="result-empty">
+                Type a password and choose Check strength to see its rating.
+            </p>
+
+            <div class="scale" id="scale" role="img" aria-label="No rating yet">
+                <div class="scale-step" data-step="0"><span class="scale-bar"></span><span class="scale-name">Weak</span></div>
+                <div class="scale-step" data-step="1"><span class="scale-bar"></span><span class="scale-name">Medium</span></div>
+                <div class="scale-step" data-step="2"><span class="scale-bar"></span><span class="scale-name">Strong</span></div>
+            </div>
+
+            <p id="resultMessage" class="result-message"></p>
+        </section>
+
+        <footer class="footer">
+            <p>
+                Your password is sent only to this app's own server to get a prediction.
+                It is not saved or logged.
+            </p>
+            <p>Built with Flask and scikit-learn.</p>
+        </footer>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
